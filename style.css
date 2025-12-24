@@ -8,9 +8,10 @@
     height: 60px ;
     background-color: #0f1111;
     color: white;
-    display: flex;
+    display: flex ;
     align-items: center;
     justify-content: space-evenly;
+    
 }
 
 .nav-logo {
@@ -21,7 +22,7 @@
 
 
 .logo {
-    background-image: url("amazon_logo.png");
+    background-image: url("");
     background-size: cover;
     height: 50px;
     width: 100px;
@@ -64,7 +65,7 @@
 
 .search-select {
     background-color: #f3f3f3;
-    width: 50px;
+    width: 100px;
     text-align: center;
     border-top-left-radius: 4px;
     border-bottom-left-radius: 4px;
@@ -96,11 +97,11 @@
 /** box 4 **/
 span {
         font-size: 0.7rem;
-         
+      
     }
 
 .nav-second {
-    font-size: .85rem;
+    font-size: 0.85rem;
     font-weight: 700;
     
 }
@@ -142,7 +143,7 @@ span {
 /** hero section **/
 .hero-section {
     background-image: url("hero_image.jpg");
-    height: 680px;
+    height: 350px;
     background-size: cover;
     display: flex;
     justify-content: center;
@@ -156,7 +157,7 @@ span {
     display: flex;
     align-items: center;
     justify-content: center;
-    font-size: .85;
+    font-size: 0.85rem;
     width: 80%;
     margin-bottom: 25px;
 }
@@ -164,3 +165,95 @@ span {
 .hero-msg a {
     color: #007185;
 }
+
+
+
+
+/** shop section **/
+/* .shop-section {
+    display: flex;
+    justify-content: space-evenly;
+    background-color: #e2e7e6;
+}
+.box {
+    border: 2px solid black;
+    height: 400px;
+    width: 23%;
+    background-color: white;
+    padding: 20px 0px 15px ;
+}
+
+
+.box-img {
+   height: 300px;
+   background-color: cover;
+   background-repeat: n o-repeat;
+}
+
+.box-content 
+{
+    margin-left: 100px;
+    margin-right: 10px;
+} */
+
+
+
+
+
+
+
+.information_section a{
+    color: white;
+    text-decoration: none;
+}
+.product_start{
+    margin:0px 0px;
+    display:flex ;
+    height: 70%;
+   
+}
+.product_start a {
+  display: inline-block;
+
+}
+
+.product_start img {
+  width: 100%;
+  height: auto;
+  /* transition: transform 10s ease; */
+
+  /* animation: scroll 20s linear infinite; */
+}
+
+/* .product_start img:hover {
+  
+  transform: translateY(-5px);
+  box-shadow: 0px 10px 20px rgba(0,0, 0,2);
+  
+} */
+/* @keyframes scroll{
+    from{
+        transform: translateX(0);
+    }
+    to{
+        transform: translatex(-40%);
+    }
+} */
+.box{
+    display: flex;
+    justify-content: space-between;
+    text-align: center;
+    margin-right: 10px;
+    margin-left: 30px;
+    
+}
+.box1{
+  display: flex;
+  flex-direction: column;
+}
+.element{
+    
+    justify-content: space-around;
+    
+}
+
